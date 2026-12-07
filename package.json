@@ -2,7 +2,7 @@
   "devDependencies": {
     "@babel/core": "^8.0.1",
     "@babel/eslint-parser": "^8.0.1",
-    "eslint": "^8.49.0",
-    "eslint-plugin-jsdoc": "^46.8.1"
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^46.10.1"
   }
 }
